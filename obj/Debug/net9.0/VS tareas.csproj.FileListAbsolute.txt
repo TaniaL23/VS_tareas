@@ -1,0 +1,192 @@
+D:\VS tareas\bin\Debug\net9.0\appsettings.Development.json
+D:\VS tareas\bin\Debug\net9.0\appsettings.json
+D:\VS tareas\bin\Debug\net9.0\VS tareas.staticwebassets.runtime.json
+D:\VS tareas\bin\Debug\net9.0\VS tareas.staticwebassets.endpoints.json
+D:\VS tareas\bin\Debug\net9.0\VS tareas.exe
+D:\VS tareas\bin\Debug\net9.0\VS tareas.deps.json
+D:\VS tareas\bin\Debug\net9.0\VS tareas.runtimeconfig.json
+D:\VS tareas\bin\Debug\net9.0\VS tareas.dll
+D:\VS tareas\bin\Debug\net9.0\VS tareas.pdb
+D:\VS tareas\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\VS tareas\obj\Debug\net9.0\VS tareas.GeneratedMSBuildEditorConfig.editorconfig
+D:\VS tareas\obj\Debug\net9.0\VS tareas.AssemblyInfoInputs.cache
+D:\VS tareas\obj\Debug\net9.0\VS tareas.AssemblyInfo.cs
+D:\VS tareas\obj\Debug\net9.0\VS tareas.csproj.CoreCompileInputs.cache
+D:\VS tareas\obj\Debug\net9.0\VS tareas.MvcApplicationPartsAssemblyInfo.cache
+D:\VS tareas\obj\Debug\net9.0\VS tareas.RazorAssemblyInfo.cache
+D:\VS tareas\obj\Debug\net9.0\VS tareas.RazorAssemblyInfo.cs
+D:\VS tareas\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\VS tareas\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\VS tareas\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\VS tareas\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\VS tareas\obj\Debug\net9.0\scopedcss\bundle\VS tareas.styles.css
+D:\VS tareas\obj\Debug\net9.0\scopedcss\projectbundle\VS tareas.bundle.scp.css
+D:\VS tareas\obj\Debug\net9.0\compressed\s9xbv6lwvb-b9sayid5wm.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\tstasuqu9n-61n19gt1b8.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\0rrv1e33no-xtxxf3hu2r.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\y1sd1pckje-bqjiyaj88i.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\lgv5xsuwj9-c2jlpeoesf.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\4z82sgaku1-erw9l3u2r3.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\56q32mmmu8-aexeepp0ev.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\dnp93c6l5z-d7shbmvgxk.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\vfqfriitjx-ausgxo2sd3.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\idduqipwem-k8d9w2qqmf.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\4aqn7ydi0p-cosvhxvwiu.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\gkwmqwf7v6-ub07r2b239.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\p667sm2j9x-fvhpjtyr6v.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\1porz1zzhz-b7pk76d08c.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\2v4ezzl72j-fsbi9cje9m.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\nn7dy0g1e4-rzd6atqjts.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\z1i5ayj72t-ee0r1s7dh0.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\yi3ebn7d09-dxx9fxp4il.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\e941hm69j6-jd9uben2k1.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\2brqtu1v6t-khv3u5hwcm.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\980ql9huzg-r4e9w2rdcm.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\ue6fpk1tqm-lcd1t2u6c8.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\xxmlfddrq8-c2oey78nd0.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\pltpdrn9ge-tdbxkamptv.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\uk7nl5oga0-j5mq2jizvt.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\aafn0fc7h2-06098lyss8.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\eu0iz8fwr4-nvvlpmu67g.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\sd2c0hlre4-s35ty4nyc5.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\dmy0deqmem-pj5nd1wqec.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\eottdzqhr8-46ein0sx1k.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\cqe6ptpe48-v0zj4ognzu.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\epd84ziimg-37tfw0ft22.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\6gvaw60bb3-hrwsygsryq.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\8074342sa4-pk9g2wxc8p.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\ez3fxy0i2w-ft3s53vfgj.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\50qggqmi7c-6cfz1n2cew.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\8k6dyp9ols-6pdc2jztkx.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\y06qh2eyz7-493y06b0oq.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\i513azn37t-iovd86k7lj.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\oov194ic4p-vr1egmr9el.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\z5pxw94eqm-kbrnm935zg.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\994vh0encl-jj8uyg4cgr.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\c2svwv9ml2-y7v9cxd14o.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\7l9bllyuxn-notf2xhcfb.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\rv3kvt6qo8-h1s4sie4z3.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\4oqvwtw91p-63fj8s7r0e.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\u41rwdx7xu-0j3bgjxly4.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\id7vrkv7h5-47otxtyo56.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\7n6gnjgmxg-4v8eqarkd7.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\grcjszqt1e-356vix0kms.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\5ilmor3rub-83jwlth58m.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\n76dv5y5l1-mrlpezrjn3.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\9bt6z85389-lzl9nlhx6b.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\q799ihktng-ag7o75518u.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\xhx3ibhkiu-x0q3zqp4vz.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\g8t6af6766-0i3buxo5is.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\empfb33lk0-o1o13a6vjx.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\i9c07obs31-ttgo8qnofa.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\0iui61hwma-2z0ns9nrw6.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\fm49wjckdq-muycvpuwrr.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\a2uwdusd2d-87fc7y1x7t.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\jrjlirk4tb-mlv21k5csn.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\z16xr8fkoi-iajlyynk11.gz
+D:\VS tareas\obj\Debug\net9.0\compressed\a1hvcgtjb9-iajlyynk11.gz
+D:\VS tareas\obj\Debug\net9.0\staticwebassets.build.json
+D:\VS tareas\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\VS tareas\obj\Debug\net9.0\staticwebassets.development.json
+D:\VS tareas\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\VS tareas\obj\Debug\net9.0\VS tareas.dll
+D:\VS tareas\obj\Debug\net9.0\refint\VS tareas.dll
+D:\VS tareas\obj\Debug\net9.0\VS tareas.pdb
+D:\VS tareas\obj\Debug\net9.0\VS tareas.genruntimeconfig.cache
+D:\VS tareas\obj\Debug\net9.0\ref\VS tareas.dll
+D:\VS_tareas\bin\Debug\net9.0\appsettings.Development.json
+D:\VS_tareas\bin\Debug\net9.0\appsettings.json
+D:\VS_tareas\bin\Debug\net9.0\VS tareas.staticwebassets.endpoints.json
+D:\VS_tareas\bin\Debug\net9.0\VS tareas.staticwebassets.runtime.json
+D:\VS_tareas\bin\Debug\net9.0\VS tareas.exe
+D:\VS_tareas\bin\Debug\net9.0\VS tareas.deps.json
+D:\VS_tareas\bin\Debug\net9.0\VS tareas.runtimeconfig.json
+D:\VS_tareas\bin\Debug\net9.0\VS tareas.dll
+D:\VS_tareas\bin\Debug\net9.0\VS tareas.pdb
+D:\VS_tareas\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\VS_tareas\obj\Debug\net9.0\VS tareas.GeneratedMSBuildEditorConfig.editorconfig
+D:\VS_tareas\obj\Debug\net9.0\VS tareas.AssemblyInfoInputs.cache
+D:\VS_tareas\obj\Debug\net9.0\VS tareas.AssemblyInfo.cs
+D:\VS_tareas\obj\Debug\net9.0\VS tareas.csproj.CoreCompileInputs.cache
+D:\VS_tareas\obj\Debug\net9.0\VS tareas.MvcApplicationPartsAssemblyInfo.cache
+D:\VS_tareas\obj\Debug\net9.0\VS tareas.RazorAssemblyInfo.cache
+D:\VS_tareas\obj\Debug\net9.0\VS tareas.RazorAssemblyInfo.cs
+D:\VS_tareas\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\VS_tareas\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\VS_tareas\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\VS_tareas\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\VS_tareas\obj\Debug\net9.0\scopedcss\bundle\VS tareas.styles.css
+D:\VS_tareas\obj\Debug\net9.0\scopedcss\projectbundle\VS tareas.bundle.scp.css
+D:\VS_tareas\obj\Debug\net9.0\compressed\s9xbv6lwvb-b9sayid5wm.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\tstasuqu9n-61n19gt1b8.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\0rrv1e33no-xtxxf3hu2r.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\y1sd1pckje-bqjiyaj88i.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\lgv5xsuwj9-c2jlpeoesf.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\4z82sgaku1-erw9l3u2r3.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\56q32mmmu8-aexeepp0ev.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\dnp93c6l5z-d7shbmvgxk.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\vfqfriitjx-ausgxo2sd3.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\idduqipwem-k8d9w2qqmf.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\4aqn7ydi0p-cosvhxvwiu.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\gkwmqwf7v6-ub07r2b239.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\p667sm2j9x-fvhpjtyr6v.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\1porz1zzhz-b7pk76d08c.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\2v4ezzl72j-fsbi9cje9m.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\nn7dy0g1e4-rzd6atqjts.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\z1i5ayj72t-ee0r1s7dh0.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\yi3ebn7d09-dxx9fxp4il.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\e941hm69j6-jd9uben2k1.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\2brqtu1v6t-khv3u5hwcm.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\980ql9huzg-r4e9w2rdcm.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\ue6fpk1tqm-lcd1t2u6c8.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\xxmlfddrq8-c2oey78nd0.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\pltpdrn9ge-tdbxkamptv.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\uk7nl5oga0-j5mq2jizvt.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\aafn0fc7h2-06098lyss8.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\eu0iz8fwr4-nvvlpmu67g.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\sd2c0hlre4-s35ty4nyc5.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\dmy0deqmem-pj5nd1wqec.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\eottdzqhr8-46ein0sx1k.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\cqe6ptpe48-v0zj4ognzu.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\epd84ziimg-37tfw0ft22.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\6gvaw60bb3-hrwsygsryq.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\8074342sa4-pk9g2wxc8p.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\ez3fxy0i2w-ft3s53vfgj.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\50qggqmi7c-6cfz1n2cew.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\8k6dyp9ols-6pdc2jztkx.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\y06qh2eyz7-493y06b0oq.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\i513azn37t-iovd86k7lj.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\oov194ic4p-vr1egmr9el.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\z5pxw94eqm-kbrnm935zg.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\994vh0encl-jj8uyg4cgr.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\c2svwv9ml2-y7v9cxd14o.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\7l9bllyuxn-notf2xhcfb.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\rv3kvt6qo8-h1s4sie4z3.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\4oqvwtw91p-63fj8s7r0e.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\u41rwdx7xu-0j3bgjxly4.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\id7vrkv7h5-47otxtyo56.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\7n6gnjgmxg-4v8eqarkd7.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\grcjszqt1e-356vix0kms.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\5ilmor3rub-83jwlth58m.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\n76dv5y5l1-mrlpezrjn3.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\9bt6z85389-lzl9nlhx6b.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\q799ihktng-ag7o75518u.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\xhx3ibhkiu-x0q3zqp4vz.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\g8t6af6766-0i3buxo5is.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\empfb33lk0-o1o13a6vjx.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\i9c07obs31-ttgo8qnofa.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\0iui61hwma-2z0ns9nrw6.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\fm49wjckdq-muycvpuwrr.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\a2uwdusd2d-87fc7y1x7t.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\jrjlirk4tb-mlv21k5csn.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\z16xr8fkoi-iajlyynk11.gz
+D:\VS_tareas\obj\Debug\net9.0\compressed\a1hvcgtjb9-iajlyynk11.gz
+D:\VS_tareas\obj\Debug\net9.0\staticwebassets.build.json
+D:\VS_tareas\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\VS_tareas\obj\Debug\net9.0\staticwebassets.development.json
+D:\VS_tareas\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\VS_tareas\obj\Debug\net9.0\VS tareas.dll
+D:\VS_tareas\obj\Debug\net9.0\refint\VS tareas.dll
+D:\VS_tareas\obj\Debug\net9.0\VS tareas.pdb
+D:\VS_tareas\obj\Debug\net9.0\VS tareas.genruntimeconfig.cache
+D:\VS_tareas\obj\Debug\net9.0\ref\VS tareas.dll

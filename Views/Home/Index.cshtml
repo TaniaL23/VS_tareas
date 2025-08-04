@@ -1,0 +1,38 @@
+﻿@model VS_tareas.Models.JugadorModel
+
+@{
+    ViewData["Title"] = "Registro de Jugadores LoL";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Registro de Jugadores de LoL</h1>
+
+    @if (Model == null || string.IsNullOrEmpty(Model.Nombre))
+    {
+        <form asp-action="Index" method="post">
+            <div>
+                <label>Nombre:</label><br />
+                <input asp-for="Nombre" required /><br /><br />
+
+                <label>Edad:</label><br />
+                <input asp-for="Edad" type="number" required /><br /><br />
+
+                <label>Frecuencia de juego:</label><br />
+                <select asp-for="FrecuenciaJuego" required>
+                    <option value="Diario">Diario</option>
+                    <option value="Semanal">Semanal</option>
+                    <option value="Mensual">Mensual</option>
+                </select><br /><br />
+
+                <label>Años de juego:</label><br />
+                <input asp-for="AniosDeJuego" type="number" required /><br /><br />
+
+                <button type="submit">Enviar</button>
+            </div>
+        </form>
+    }
+    else
+    {
+        <h2>@ViewBag.Mensaje</h2>
+    }
+</div>
